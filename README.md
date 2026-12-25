@@ -16,6 +16,8 @@ references/
   domain-backend-api.md          # 领域规则：Web 后端与 API
   domain-db-migration.md         # 领域规则：数据库 Schema 与迁移
   domain-frontend.md             # 领域规则：前端与交互工程
+  domain-embedded.md             # 领域规则：嵌入式与固件开发
+  domain-mobile.md               # 领域规则：移动端应用开发（Android/iOS）
 scripts/
   check-skill.py                 # 校验 skill 结构、字符/行数双门禁、frontmatter 与引用
   check-project-docs.py          # 项目侧校验模板：STATE/kb 行数、索引覆盖与 L2 头部

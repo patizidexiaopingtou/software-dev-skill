@@ -97,4 +97,5 @@ description: 通用软件开发工作流，模拟资深工程师的做法：会�
 - `references/architecture-structure.md`：架构设计与目录准则。
 - `references/review-checklist.md`：自审、复查与验收清单。
 - 领域扩展（按场景读）：`references/domain-finance.md`（财务）、`references/domain-backend-api.md`（后端 API）、
-  `references/domain-db-migration.md`（库迁移）、`references/domain-frontend.md`（前端）。
+  `references/domain-db-migration.md`（库迁移）、`references/domain-frontend.md`（前端）、
+  `references/domain-embedded.md`（嵌入式）、`references/domain-mobile.md`（移动端）。
