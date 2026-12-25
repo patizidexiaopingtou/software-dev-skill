@@ -43,7 +43,7 @@ docs/ai/
 |---|---|
 | 新增/改接口 | kb/howto/add-api-endpoint.md, kb/conventions/api.md |
 | 改数据库 | kb/howto/db-migration.md, ARCHITECTURE.md#数据 |
-| 报错/排障 | grep -ri "<关键词>" docs/ai/kb/pitfalls/ |
+| 报错/排障 | 按关键词搜索 docs/ai/kb/pitfalls/ |
 | 业务名词不懂 | kb/domain/glossary.md |
 | 发布/回滚 | kb/runbooks/release.md |
 ```
@@ -84,7 +84,7 @@ verified: <commit或日期>
 ## 检索策略（AI 使用时）
 1. 先按 L0 路由表直达 L2（每主题 1~3 篇）；
 2. 未命中：已知精准报错片段/标识符 → 优先用环境原生搜索能力在 `kb/` 全文搜关键词（仅返回匹配文件路径，再读 1~3 篇）；主题宽泛或不确定术语 → 先读相关 `INDEX.md`；
-3. 需查阅既有 >20KB 原始大文档：先查 `kb/reference/` 是否有「大文档章节地图」（无则在摸底/沉淀阶段补建，不在只读查询时顺手新建）；二跳读原文档时**限定单文件 + 仅匹配标题行（如 `^#+ `）或截断前 N 条**，再按段读取（≤200 行/次），防止匹配结果撑爆上下文；若降级用 Windows PowerShell 5.1 `Select-String` 搜中文须显式加 `-Encoding UTF8`（否则默认 ANSI 导致静默漏检）；
+3. 需查阅既有 >20KB 原始大文档：先查 `kb/reference/` 是否有「大文档章节地图」（无则在摸底/沉淀阶段补建，不在只读查询时顺手新建）；二跳读原文档时**限定单文件 + 仅匹配标题行（如 `^#+ `）或截断前 N 条**，再按段读取（≤200 行/次），防止匹配结果撑爆上下文（降级用 PowerShell 5.1 搜中文的编码要求见 `SKILL.md` §7.9）；
 4. 仍无结果才看 ARCHITECTURE.md 或探索代码，并在完成后沉淀。
 读到的 kb 内容与代码冲突 → 以代码为准，修正或标记 kb 文档。
 

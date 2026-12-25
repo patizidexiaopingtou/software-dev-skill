@@ -58,8 +58,8 @@ build: ...  test: ...  lint: ...  run: ...
 
 ## TASKS.md 模板
 ```
-| ID | 描述 | 验收标准 | 状态(todo/doing/done/blocked) | 证据(commit/命令) |
-（多智能体并行时再加"负责人"列）
+| ID | 描述 | 验收标准 | 状态(todo/doing/done/blocked/pending-human) | 证据(commit/命令) |
+（多智能体并行时再加"负责人"列；`pending-human` 指已演练并交付脚本、仅待人类亲自执行，区别于 `blocked`）
 ```
 完成的任务季度性归档到 `TASKS-archive.md`，主表保持短。
 
